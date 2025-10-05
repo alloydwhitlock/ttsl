@@ -130,11 +130,7 @@ strong {
 
 /* When actual image is available, use this class */
 .hero-bg.has-image {
-  background-image: url('/images/hero-bg.webp');
-  background-image: image-set(
-    url('/images/hero-bg.webp') type('image/webp'),
-    url('/images/hero-bg.jpg') type('image/jpeg')
-  );
+  background-image: url('/images/hero-bg.jpg');
   background-size: cover;
   background-position: center;
   opacity: 0.4;
@@ -290,51 +286,24 @@ strong {
 
 /* When actual images are available */
 .support-img-1.has-image {
-  background-image: url('/images/support-1.webp');
-  background-image: image-set(
-    url('/images/support-1.webp') type('image/webp'),
-    url('/images/support-1.jpg') type('image/jpeg')
-  );
+  background-image: url('/images/support-1.jpg');
   background-size: cover;
   background-position: center;
 }
 
 .support-img-2.has-image {
-  background-image: url('/images/support-2.webp');
-  background-image: image-set(
-    url('/images/support-2.webp') type('image/webp'),
-    url('/images/support-2.jpg') type('image/jpeg')
-  );
+  background-image: url('/images/support-2.jpg');
   background-size: cover;
   background-position: center;
 }
 
 .support-img-3.has-image {
-  background-image: url('/images/support-3.webp');
-  background-image: image-set(
-    url('/images/support-3.webp') type('image/webp'),
-    url('/images/support-3.jpg') type('image/jpeg')
-  );
+  background-image: url('/images/support-3.jpg');
   background-size: cover;
   background-position: center;
 }
 
-.support-img::after {
-  content: "RETRO CG";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font-size: 2rem;
-  font-weight: 900;
-  color: rgba(0, 0, 0, 0.3);
-  text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.3);
-  pointer-events: none;
-}
-
-.support-img.has-image::after {
-  display: none;
-}
+/* Remove placeholder watermark overlay now that real images are used */
 
 /* ============================================
    GUIDELINES SECTION - BOLD VISUAL TREATMENT

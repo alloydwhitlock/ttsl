@@ -25,13 +25,7 @@ Use AI image generation tools (DALL-E, Midjourney, Stable Diffusion, etc.) with 
 After generating images:
 
 1. Save original high-quality JPGs with the filenames above
-2. Create WebP versions for modern browsers:
-   ```bash
-   cwebp -q 85 hero-bg.jpg -o hero-bg.webp
-   cwebp -q 85 support-1.jpg -o support-1.webp
-   cwebp -q 85 support-2.jpg -o support-2.webp
-   cwebp -q 85 support-3.jpg -o support-3.webp
-   ```
+2. WebP is optional and currently not used. PNG/JPG are sufficient.
 3. Place all files in this directory (`src/images/`)
 
 ## Temporary Placeholders

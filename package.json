@@ -1,0 +1,20 @@
+{
+  "name": "thick-thighs-save-lives",
+  "version": "1.0.0",
+  "description": "A hilarious Government PSA-style one-pager celebrating thick thighs",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "start": "eleventy --serve"
+  },
+  "keywords": [
+    "thick-thighs",
+    "psa",
+    "static-site"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

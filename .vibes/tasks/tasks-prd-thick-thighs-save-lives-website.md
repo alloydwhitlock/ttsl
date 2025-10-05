@@ -44,17 +44,17 @@
   - [x] 3.5 Add "Learn More" CTA buttons linking to https://www.youtube.com/watch?v=X53ZSxkQ3Ho
   - [x] 3.6 Write footer with government-style disclaimer ("Department of Thick Thigh Safety")
 
-- [ ] 4.0 Brutalist/Y2K CSS Styling
-  - [ ] 4.1 Create `src/css/style.css` with CSS reset and base styles
-  - [ ] 4.2 Define CSS custom properties for color palette (high-contrast: black/white, neon accents)
-  - [ ] 4.3 Implement bold typography using system font stack
-  - [ ] 4.4 Style hero/header section with asymmetric layout
-  - [ ] 4.5 Style manifesto section with chunky borders and Y2K elements
-  - [ ] 4.6 Style safety guidelines section with bold visual treatment
-  - [ ] 4.7 Style CTA buttons with Y2K aesthetic (gradients, beveled edges, shadows)
-  - [ ] 4.8 Style footer section
-  - [ ] 4.9 Add responsive media queries (mobile-first approach)
-  - [ ] 4.10 Add Y2K effects (metallic gradients, text shadows, border effects)
+- [x] 4.0 Brutalist/Y2K CSS Styling
+  - [x] 4.1 Create `src/css/style.css` with CSS reset and base styles
+  - [x] 4.2 Define CSS custom properties for color palette (high-contrast: black/white, neon accents)
+  - [x] 4.3 Implement bold typography using system font stack
+  - [x] 4.4 Style hero/header section with asymmetric layout
+  - [x] 4.5 Style manifesto section with chunky borders and Y2K elements
+  - [x] 4.6 Style safety guidelines section with bold visual treatment
+  - [x] 4.7 Style CTA buttons with Y2K aesthetic (gradients, beveled edges, shadows)
+  - [x] 4.8 Style footer section
+  - [x] 4.9 Add responsive media queries (mobile-first approach)
+  - [x] 4.10 Add Y2K effects (metallic gradients, text shadows, border effects)
 
 - [ ] 5.0 Retro CG Image Assets
   - [ ] 5.1 Generate hero image with retro CG aesthetic (early 2000s 3D render, low-poly) - 1920x1080

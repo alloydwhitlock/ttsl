@@ -1,0 +1,524 @@
+/* ============================================
+   CSS RESET & BASE STYLES
+   ============================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   CSS CUSTOM PROPERTIES - COLOR PALETTE
+   ============================================ */
+:root {
+  /* High-contrast base colors */
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-gray-dark: #1a1a1a;
+  --color-gray-light: #e0e0e0;
+  
+  /* Neon accents - Y2K style */
+  --color-neon-green: #00ff41;
+  --color-neon-pink: #ff10f0;
+  --color-neon-cyan: #00ffff;
+  --color-neon-yellow: #ffff00;
+  --color-alert-red: #ff0000;
+  
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+  --space-xl: 4rem;
+  
+  /* Typography */
+  --font-system: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ============================================
+   TYPOGRAPHY - BOLD SYSTEM FONT STACK
+   ============================================ */
+body {
+  font-family: var(--font-system);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--color-black);
+  background: var(--color-white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-weight: 900;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2rem, 8vw, 5rem);
+  text-shadow: 4px 4px 0 var(--color-neon-cyan),
+               8px 8px 0 var(--color-neon-pink);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 5vw, 3rem);
+  margin-bottom: var(--space-md);
+  border-bottom: 8px solid var(--color-black);
+  padding-bottom: var(--space-sm);
+  background: linear-gradient(180deg, var(--color-neon-yellow) 0%, var(--color-white) 50%);
+  padding: var(--space-sm);
+  box-shadow: 8px 8px 0 var(--color-black);
+}
+
+h3 {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  margin-bottom: var(--space-sm);
+}
+
+p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  margin-bottom: var(--space-sm);
+  font-weight: 500;
+}
+
+strong {
+  font-weight: 900;
+  color: var(--color-black);
+}
+
+/* ============================================
+   HERO/HEADER SECTION - ASYMMETRIC LAYOUT
+   ============================================ */
+.hero {
+  background: var(--color-black);
+  color: var(--color-white);
+  padding: var(--space-md);
+  border: 12px solid var(--color-neon-green);
+  border-bottom: 20px solid var(--color-neon-pink);
+  position: relative;
+  overflow: hidden;
+  margin-bottom: var(--space-xl);
+  box-shadow: 20px 20px 0 var(--color-neon-cyan);
+  transform: skewY(-1deg);
+}
+
+.hero > * {
+  transform: skewY(1deg);
+}
+
+.alert-banner {
+  background: var(--color-alert-red);
+  color: var(--color-white);
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  font-weight: 900;
+  text-align: center;
+  padding: var(--space-sm);
+  border: 6px solid var(--color-black);
+  margin-bottom: var(--space-md);
+  animation: pulse 2s infinite;
+  text-shadow: 3px 3px 0 var(--color-black);
+  letter-spacing: 0.1em;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+.hero h1 {
+  text-align: center;
+  margin-bottom: var(--space-md);
+  color: var(--color-white);
+  text-shadow: 4px 4px 0 var(--color-neon-cyan),
+               8px 8px 0 var(--color-neon-pink),
+               12px 12px 0 var(--color-neon-green);
+}
+
+.subtitle {
+  text-align: center;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  color: var(--color-neon-yellow);
+  margin-bottom: var(--space-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.date {
+  text-align: center;
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  color: var(--color-neon-green);
+  font-weight: 600;
+  border: 3px solid var(--color-neon-green);
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  margin-left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-gray-dark);
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+.content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+/* ============================================
+   MANIFESTO SECTION - CHUNKY BORDERS & Y2K
+   ============================================ */
+.manifesto {
+  background: linear-gradient(135deg, var(--color-white) 0%, var(--color-gray-light) 100%);
+  border: 10px solid var(--color-black);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+  position: relative;
+  box-shadow: 15px 15px 0 var(--color-neon-pink),
+              30px 30px 0 var(--color-neon-cyan);
+}
+
+.manifesto::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 60px;
+  height: 60px;
+  background: var(--color-neon-yellow);
+  border: 6px solid var(--color-black);
+  transform: rotate(45deg);
+}
+
+.manifesto p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.7;
+  margin-bottom: var(--space-md);
+  padding-left: var(--space-sm);
+  border-left: 6px solid var(--color-neon-green);
+  background: var(--color-white);
+  padding: var(--space-sm);
+}
+
+/* ============================================
+   GUIDELINES SECTION - BOLD VISUAL TREATMENT
+   ============================================ */
+.guidelines {
+  margin-bottom: var(--space-xl);
+  padding: var(--space-lg);
+  background: var(--color-black);
+  border: 15px solid var(--color-neon-cyan);
+}
+
+.guidelines h2 {
+  color: var(--color-neon-yellow);
+  background: var(--color-black);
+  border-color: var(--color-neon-pink);
+  box-shadow: 8px 8px 0 var(--color-neon-green);
+}
+
+.guideline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.guideline-item {
+  background: var(--color-white);
+  border: 8px solid var(--color-neon-pink);
+  padding: var(--space-md);
+  position: relative;
+  box-shadow: 10px 10px 0 var(--color-neon-green);
+  transition: transform 0.2s ease;
+}
+
+.guideline-item:hover {
+  transform: translate(-5px, -5px);
+  box-shadow: 15px 15px 0 var(--color-neon-green);
+}
+
+.guideline-number {
+  position: absolute;
+  top: -20px;
+  left: var(--space-sm);
+  background: var(--color-neon-yellow);
+  color: var(--color-black);
+  font-size: 2.5rem;
+  font-weight: 900;
+  padding: var(--space-xs) var(--space-sm);
+  border: 6px solid var(--color-black);
+  line-height: 1;
+  box-shadow: 5px 5px 0 var(--color-neon-cyan);
+}
+
+.guideline-item h3 {
+  margin-top: var(--space-md);
+  color: var(--color-black);
+  font-size: 1.5rem;
+  border-bottom: 4px solid var(--color-neon-cyan);
+  padding-bottom: var(--space-xs);
+}
+
+.guideline-item p {
+  color: var(--color-black);
+  font-weight: 500;
+  line-height: 1.6;
+  margin-top: var(--space-sm);
+}
+
+/* ============================================
+   CTA SECTION - Y2K BUTTON AESTHETIC
+   ============================================ */
+.cta {
+  text-align: center;
+  padding: var(--space-xl);
+  background: linear-gradient(135deg, 
+    var(--color-neon-pink) 0%, 
+    var(--color-neon-cyan) 50%, 
+    var(--color-neon-green) 100%);
+  border: 12px solid var(--color-black);
+  margin-bottom: var(--space-xl);
+  box-shadow: 20px 20px 0 var(--color-black);
+}
+
+.cta h2 {
+  background: var(--color-black);
+  color: var(--color-neon-yellow);
+  border: none;
+  box-shadow: 10px 10px 0 var(--color-white);
+  margin: 0 auto var(--space-md);
+  display: inline-block;
+  padding: var(--space-sm) var(--space-md);
+}
+
+.cta-text {
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  color: var(--color-black);
+  font-weight: 700;
+  margin-bottom: var(--space-lg);
+  background: var(--color-white);
+  padding: var(--space-md);
+  border: 6px solid var(--color-black);
+  display: inline-block;
+  text-shadow: 2px 2px 0 var(--color-neon-yellow);
+}
+
+.cta-button {
+  display: inline-block;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 900;
+  color: var(--color-black);
+  background: linear-gradient(180deg, 
+    var(--color-neon-yellow) 0%, 
+    var(--color-neon-green) 100%);
+  padding: var(--space-md) var(--space-xl);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 8px solid var(--color-black);
+  box-shadow: 
+    inset 0 -8px 0 rgba(0, 0, 0, 0.2),
+    10px 10px 0 var(--color-black);
+  transition: all 0.2s ease;
+  position: relative;
+  cursor: pointer;
+  margin: var(--space-md) 0;
+}
+
+.cta-button::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.cta-button:hover {
+  transform: translate(-5px, -5px);
+  box-shadow: 
+    inset 0 -8px 0 rgba(0, 0, 0, 0.2),
+    15px 15px 0 var(--color-black);
+}
+
+.cta-button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 
+    inset 0 -8px 0 rgba(0, 0, 0, 0.2),
+    5px 5px 0 var(--color-black);
+}
+
+.cta-subtext {
+  font-size: clamp(0.9rem, 1.8vw, 1.2rem);
+  color: var(--color-black);
+  font-weight: 600;
+  background: var(--color-white);
+  padding: var(--space-sm);
+  border: 4px solid var(--color-black);
+  display: inline-block;
+  margin-top: var(--space-sm);
+}
+
+/* ============================================
+   FOOTER SECTION
+   ============================================ */
+.footer {
+  background: var(--color-gray-dark);
+  color: var(--color-white);
+  padding: var(--space-xl) var(--space-md);
+  border-top: 20px solid var(--color-neon-green);
+  margin-top: var(--space-xl);
+}
+
+.footer-seal {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.seal {
+  font-size: 5rem;
+  margin-bottom: var(--space-sm);
+  filter: drop-shadow(4px 4px 0 var(--color-neon-cyan));
+}
+
+.footer-seal p {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  font-weight: 700;
+  margin-bottom: var(--space-xs);
+  color: var(--color-neon-yellow);
+}
+
+.footer-disclaimer {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  border: 6px solid var(--color-neon-cyan);
+  padding: var(--space-md);
+  background: var(--color-black);
+}
+
+.footer-disclaimer p {
+  font-size: clamp(0.9rem, 1.8vw, 1.1rem);
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: var(--space-sm);
+  color: var(--color-gray-light);
+}
+
+.footer-disclaimer .small {
+  font-size: clamp(0.8rem, 1.5vw, 0.95rem);
+  color: var(--color-neon-green);
+  font-weight: 400;
+}
+
+/* ============================================
+   RESPONSIVE MEDIA QUERIES - MOBILE FIRST
+   ============================================ */
+@media (max-width: 768px) {
+  .hero {
+    padding: var(--space-sm);
+    box-shadow: 10px 10px 0 var(--color-neon-cyan);
+    border-width: 8px;
+    border-bottom-width: 12px;
+  }
+  
+  .hero h1 {
+    text-shadow: 2px 2px 0 var(--color-neon-cyan),
+                 4px 4px 0 var(--color-neon-pink);
+  }
+  
+  .manifesto {
+    padding: var(--space-md);
+    box-shadow: 8px 8px 0 var(--color-neon-pink),
+                16px 16px 0 var(--color-neon-cyan);
+  }
+  
+  .manifesto::before {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .guidelines {
+    padding: var(--space-md);
+  }
+  
+  .guideline-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+  
+  .cta {
+    padding: var(--space-md);
+    box-shadow: 10px 10px 0 var(--color-black);
+  }
+  
+  .cta-button {
+    padding: var(--space-sm) var(--space-md);
+    box-shadow: 5px 5px 0 var(--color-black);
+  }
+  
+  .cta-button:hover {
+    box-shadow: 8px 8px 0 var(--color-black);
+  }
+  
+  h2 {
+    box-shadow: 4px 4px 0 var(--color-black);
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .guideline-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================================
+   Y2K EFFECTS - METALLIC & SPECIAL EFFECTS
+   ============================================ */
+@media (prefers-reduced-motion: no-preference) {
+  .hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+      transparent, 
+      rgba(255, 255, 255, 0.3), 
+      transparent);
+    animation: shine 8s infinite;
+  }
+  
+  @keyframes shine {
+    0% { left: -100%; }
+    50%, 100% { left: 100%; }
+  }
+}
+
+/* Print styles */
+@media print {
+  .hero {
+    border: 2px solid var(--color-black);
+    box-shadow: none;
+  }
+  
+  .manifesto,
+  .cta,
+  .guideline-item {
+    box-shadow: none;
+    page-break-inside: avoid;
+  }
+}
+

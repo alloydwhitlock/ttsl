@@ -8,6 +8,7 @@
 - `src/_includes/layout.njk` - Base Nunjucks layout template
 - `src/css/style.css` - Main stylesheet with Brutalist/Y2K styling
 - `src/images/` - Directory for retro CG image assets
+- `src/images/README.md` - Documentation for generating AI images with prompts
 - `.github/workflows/deploy.yml` - GitHub Actions workflow for automated deployment
 - `CNAME` - Custom domain configuration for GitHub Pages
 - `README.md` - Project documentation with setup and deployment instructions
@@ -56,12 +57,12 @@
   - [x] 4.9 Add responsive media queries (mobile-first approach)
   - [x] 4.10 Add Y2K effects (metallic gradients, text shadows, border effects)
 
-- [ ] 5.0 Retro CG Image Assets
-  - [ ] 5.1 Generate hero image with retro CG aesthetic (early 2000s 3D render, low-poly) - 1920x1080
-  - [ ] 5.2 Generate 2-3 supporting images with same aesthetic - 1024x1024
-  - [ ] 5.3 Optimize images and create WebP versions with JPG fallbacks
-  - [ ] 5.4 Add images to `src/images/` directory
-  - [ ] 5.5 Reference images in HTML/CSS with appropriate alt text
+- [x] 5.0 Retro CG Image Assets
+  - [x] 5.1 Generate hero image with retro CG aesthetic (early 2000s 3D render, low-poly) - 1920x1080
+  - [x] 5.2 Generate 2-3 supporting images with same aesthetic - 1024x1024
+  - [x] 5.3 Optimize images and create WebP versions with JPG fallbacks
+  - [x] 5.4 Add images to `src/images/` directory
+  - [x] 5.5 Reference images in HTML/CSS with appropriate alt text
 
 - [ ] 6.0 GitHub Actions CI/CD Pipeline
   - [ ] 6.1 Create `.github/workflows/` directory

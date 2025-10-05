@@ -3,11 +3,14 @@ layout: layout.njk
 title: Thick Thighs Save Lives - Official PSA
 ---
 
-<header class="hero">
-  <div class="alert-banner">⚠️ PUBLIC SERVICE ANNOUNCEMENT ⚠️</div>
-  <h1>NATIONAL THICK THIGH SAFETY INITIATIVE</h1>
-  <p class="subtitle">A Critical Message from the Department of Thick Thigh Safety</p>
-  <div class="date">Issued: October 2025 | Priority Level: MAXIMUM</div>
+<header class="hero" role="banner">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="alert-banner">⚠️ PUBLIC SERVICE ANNOUNCEMENT ⚠️</div>
+    <h1>NATIONAL THICK THIGH SAFETY INITIATIVE</h1>
+    <p class="subtitle">A Critical Message from the Department of Thick Thigh Safety</p>
+    <div class="date">Issued: October 2025 | Priority Level: MAXIMUM</div>
+  </div>
 </header>
 
 <main class="content">
@@ -27,6 +30,12 @@ title: Thick Thighs Save Lives - Official PSA
 
   <section class="guidelines">
     <h2>OFFICIAL SAFETY PROTOCOLS</h2>
+    
+    <div class="supporting-images">
+      <div class="support-img support-img-1" role="img" aria-label="Retro CG illustration supporting thick thigh safety"></div>
+      <div class="support-img support-img-2" role="img" aria-label="Y2K style 3D render emphasizing structural integrity"></div>
+      <div class="support-img support-img-3" role="img" aria-label="Early 2000s CGI representation of safety standards"></div>
+    </div>
     
     <div class="guideline-grid">
       <div class="guideline-item">

@@ -108,10 +108,48 @@ strong {
   margin-bottom: var(--space-xl);
   box-shadow: 20px 20px 0 var(--color-neon-cyan);
   transform: skewY(-1deg);
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.hero > * {
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, 
+    var(--color-neon-pink) 0%,
+    var(--color-neon-cyan) 50%,
+    var(--color-neon-green) 100%);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+/* When actual image is available, use this class */
+.hero-bg.has-image {
+  background-image: url('/images/hero-bg.webp');
+  background-image: image-set(
+    url('/images/hero-bg.webp') type('image/webp'),
+    url('/images/hero-bg.jpg') type('image/jpeg')
+  );
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
   transform: skewY(1deg);
+}
+
+.hero-content > * {
+  position: relative;
+  z-index: 2;
 }
 
 .alert-banner {
@@ -207,6 +245,95 @@ strong {
   border-left: 6px solid var(--color-neon-green);
   background: var(--color-white);
   padding: var(--space-sm);
+}
+
+/* ============================================
+   SUPPORTING IMAGES - RETRO CG AESTHETIC
+   ============================================ */
+.supporting-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-md);
+}
+
+.support-img {
+  aspect-ratio: 1;
+  border: 8px solid var(--color-neon-yellow);
+  box-shadow: 10px 10px 0 var(--color-neon-pink);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Placeholder gradients for each image */
+.support-img-1 {
+  background: linear-gradient(45deg,
+    var(--color-neon-cyan) 0%,
+    var(--color-neon-pink) 50%,
+    var(--color-neon-yellow) 100%);
+}
+
+.support-img-2 {
+  background: linear-gradient(135deg,
+    var(--color-neon-green) 0%,
+    var(--color-neon-cyan) 50%,
+    var(--color-neon-pink) 100%);
+}
+
+.support-img-3 {
+  background: linear-gradient(225deg,
+    var(--color-neon-yellow) 0%,
+    var(--color-neon-green) 50%,
+    var(--color-neon-cyan) 100%);
+}
+
+/* When actual images are available */
+.support-img-1.has-image {
+  background-image: url('/images/support-1.webp');
+  background-image: image-set(
+    url('/images/support-1.webp') type('image/webp'),
+    url('/images/support-1.jpg') type('image/jpeg')
+  );
+  background-size: cover;
+  background-position: center;
+}
+
+.support-img-2.has-image {
+  background-image: url('/images/support-2.webp');
+  background-image: image-set(
+    url('/images/support-2.webp') type('image/webp'),
+    url('/images/support-2.jpg') type('image/jpeg')
+  );
+  background-size: cover;
+  background-position: center;
+}
+
+.support-img-3.has-image {
+  background-image: url('/images/support-3.webp');
+  background-image: image-set(
+    url('/images/support-3.webp') type('image/webp'),
+    url('/images/support-3.jpg') type('image/jpeg')
+  );
+  background-size: cover;
+  background-position: center;
+}
+
+.support-img::after {
+  content: "RETRO CG";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  font-weight: 900;
+  color: rgba(0, 0, 0, 0.3);
+  text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.3);
+  pointer-events: none;
+}
+
+.support-img.has-image::after {
+  display: none;
 }
 
 /* ============================================
@@ -431,11 +558,21 @@ strong {
     box-shadow: 10px 10px 0 var(--color-neon-cyan);
     border-width: 8px;
     border-bottom-width: 12px;
+    min-height: 400px;
   }
   
-  .hero h1 {
+  .hero-content h1 {
     text-shadow: 2px 2px 0 var(--color-neon-cyan),
                  4px 4px 0 var(--color-neon-pink);
+  }
+  
+  .supporting-images {
+    grid-template-columns: 1fr;
+    padding: var(--space-sm);
+  }
+  
+  .support-img::after {
+    font-size: 1.5rem;
   }
   
   .manifesto {

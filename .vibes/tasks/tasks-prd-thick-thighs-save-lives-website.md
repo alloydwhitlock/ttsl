@@ -36,13 +36,13 @@
   - [x] 2.4 Create base layout template at `src/_includes/layout.njk` with HTML structure
   - [x] 2.5 Add build and serve scripts to `package.json`
 
-- [ ] 3.0 Content Creation (Government PSA Style)
-  - [ ] 3.1 Create `src/index.md` with frontmatter and layout reference
-  - [ ] 3.2 Write hero/header section ("A Public Service Announcement" / "National Thick Thigh Safety Initiative")
-  - [ ] 3.3 Write Government PSA-style manifesto content (3-5 paragraphs about "public safety importance")
-  - [ ] 3.4 Write 3-4 fake safety guidelines/official recommendations
-  - [ ] 3.5 Add "Learn More" CTA buttons linking to https://www.youtube.com/watch?v=X53ZSxkQ3Ho
-  - [ ] 3.6 Write footer with government-style disclaimer ("Department of Thick Thigh Safety")
+- [x] 3.0 Content Creation (Government PSA Style)
+  - [x] 3.1 Create `src/index.md` with frontmatter and layout reference
+  - [x] 3.2 Write hero/header section ("A Public Service Announcement" / "National Thick Thigh Safety Initiative")
+  - [x] 3.3 Write Government PSA-style manifesto content (3-5 paragraphs about "public safety importance")
+  - [x] 3.4 Write 3-4 fake safety guidelines/official recommendations
+  - [x] 3.5 Add "Learn More" CTA buttons linking to https://www.youtube.com/watch?v=X53ZSxkQ3Ho
+  - [x] 3.6 Write footer with government-style disclaimer ("Department of Thick Thigh Safety")
 
 - [ ] 4.0 Brutalist/Y2K CSS Styling
   - [ ] 4.1 Create `src/css/style.css` with CSS reset and base styles

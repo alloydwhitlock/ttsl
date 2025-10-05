@@ -22,19 +22,19 @@
 
 ## Tasks
 
-- [ ] 1.0 Project Setup & Configuration
+- [x] 1.0 Project Setup & Configuration
   - [x] 1.1 Initialize pnpm project with `package.json`
   - [x] 1.2 Install 11ty as dev dependency (`@11ty/eleventy`)
   - [x] 1.3 Create basic directory structure (`src/`, `src/_includes/`, `src/css/`, `src/images/`)
   - [x] 1.4 Create `.gitignore` file (ignore `node_modules/`, `_site/`, `.DS_Store`)
   - [x] 1.5 Initialize git repository
 
-- [ ] 2.0 11ty Static Site Generator Configuration
-  - [ ] 2.1 Create `.eleventy.js` config file with input/output directories
-  - [ ] 2.2 Configure passthrough copy for CSS and images
-  - [ ] 2.3 Set up Nunjucks as template engine
-  - [ ] 2.4 Create base layout template at `src/_includes/layout.njk` with HTML structure
-  - [ ] 2.5 Add build and serve scripts to `package.json`
+- [x] 2.0 11ty Static Site Generator Configuration
+  - [x] 2.1 Create `.eleventy.js` config file with input/output directories
+  - [x] 2.2 Configure passthrough copy for CSS and images
+  - [x] 2.3 Set up Nunjucks as template engine
+  - [x] 2.4 Create base layout template at `src/_includes/layout.njk` with HTML structure
+  - [x] 2.5 Add build and serve scripts to `package.json`
 
 - [ ] 3.0 Content Creation (Government PSA Style)
   - [ ] 3.1 Create `src/index.md` with frontmatter and layout reference

@@ -64,15 +64,15 @@
   - [x] 5.4 Add images to `src/images/` directory
   - [x] 5.5 Reference images in HTML/CSS with appropriate alt text
 
-- [ ] 6.0 GitHub Actions CI/CD Pipeline
-  - [ ] 6.1 Create `.github/workflows/` directory
-  - [ ] 6.2 Create `deploy.yml` workflow file
-  - [ ] 6.3 Configure workflow to trigger on push to main branch
-  - [ ] 6.4 Add pnpm setup and dependency installation step
-  - [ ] 6.5 Add 11ty build step
-  - [ ] 6.6 Add deployment step to GitHub Pages (gh-pages branch or GitHub Pages source)
-  - [ ] 6.7 Create `CNAME` file with `thickthighsave.live` domain
-  - [ ] 6.8 Test workflow by pushing to main branch
+- [x] 6.0 GitHub Actions CI/CD Pipeline
+  - [x] 6.1 Create `.github/workflows/` directory
+  - [x] 6.2 Create `deploy.yml` workflow file
+  - [x] 6.3 Configure workflow to trigger on push to main branch
+  - [x] 6.4 Add npm setup and dependency installation step
+  - [x] 6.5 Add 11ty build step
+  - [x] 6.6 Add deployment step to GitHub Pages (gh-pages branch or GitHub Pages source)
+  - [x] 6.7 Create `CNAME` file with `thickthighsave.live` domain
+  - [x] 6.8 Test workflow by pushing to main branch
 
 - [ ] 7.0 Documentation & Final Polish
   - [ ] 7.1 Create `README.md` with project overview and description

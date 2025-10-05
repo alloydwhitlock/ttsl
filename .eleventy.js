@@ -4,6 +4,9 @@ module.exports = function(eleventyConfig) {
   
   // Passthrough copy for images
   eleventyConfig.addPassthroughCopy("src/images");
+  
+  // Passthrough copy for CNAME (GitHub Pages custom domain)
+  eleventyConfig.addPassthroughCopy("CNAME");
 
   return {
     // Set up Nunjucks as template engine
